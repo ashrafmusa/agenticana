@@ -1,8 +1,8 @@
 {
   "models": {
     "lite": "gemini-2.0-flash-lite / gpt-4o-mini",
-    "flash": "gemini-2.0-flash / gpt-4o / claud-3.5-haiku",
-    "pro": "gemini-1.5-pro / claud-3.5-sonnet",
+    "flash": "gemini-2.0-flash / gpt-4o / claude-3.5-haiku",
+    "pro": "gemini-1.5-pro / claude-3.5-sonnet",
     "pro-extended": "gemini-2.0-pro / claud-3.5-opus"
   },
   "thresholds": {
